@@ -1,0 +1,6 @@
+{
+  "name": "FAMILYOS",
+  "description": "The operating system for family offices — governance, role-scoped privacy, decisions, and obligations in one frosted-glass workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
